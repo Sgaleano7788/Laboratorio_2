@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- 
+        TÍTULO DE LA PÁGINA 
+        Muestra "Número Mayor" en la pestaña del navegador.
+    -->
+    <title>Número Mayor</title>
+
+    <!-- 
+        ARCHIVO DE ESTILOS (CSS)
+        Contiene el diseño visual de la página.
+    -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- 
+        ARCHIVO DE LÓGICA (JavaScript)
+        Incluye la función btnMayor() usada en esta página.
+    -->
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<!-- 
+    TÍTULO DEL EJERCICIO 
+    Indica que la página permite determinar el número mayor entre dos.
+-->
+<h2>Determinar Número Mayor</h2>
+
+<!-- 
+    TARJETA QUE CONTIENE EL INPUT, BOTÓN Y RESULTADO
+    Se usa para mantener el diseño ordenado y limpio.
+-->
+<div class="card">
+
+    <!-- 
+        PRIMER CAMPO NUMÉRICO
+        - id="num1": usado por JavaScript para leer su valor.
+        - type="number": restringe el input a números.
+    -->
+    <input id="num1" type="number" placeholder="Número 1">
+
+    <!-- 
+        SEGUNDO CAMPO NUMÉRICO
+        - id="num2": también leído por JavaScript.
+    -->
+    <input id="num2" type="number" placeholder="Número 2">
+
+    <!-- 
+        BOTÓN QUE EJECUTA LA FUNCIÓN btnMayor()
+        Esta función (en script.js) compara los dos números.
+    -->
+    <button onclick="btnMayor()">Calcular</button>
+
+    <!-- 
+        ZONA DONDE SE MOSTRARÁ EL RESULTADO
+        Ejemplo: "El número mayor es 8".
+        El contenido lo genera JavaScript.
+    -->
+    <p id="mayorResultado"></p>
+
+</div>
+
+<!-- 
+    ENLACE PARA REGRESAR AL MENÚ PRINCIPAL
+-->
+<a href="index.html" class="btn-back">Volver al menú</a>
+
+</body>
+</html>

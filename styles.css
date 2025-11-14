@@ -1,0 +1,141 @@
+/* ================================
+   ESTILO GENERAL DE LA PÁGINA
+   ================================ */
+
+/* Estilo base del cuerpo del sitio */
+body {
+    font-family: "Segoe UI", sans-serif; /* Fuente moderna y legible */
+    background: #eef2f7;                /* Fondo gris claro */
+    margin: 0;                           /* Sin márgenes por defecto */
+    padding: 20px;                       /* Espacio interior general */
+    color: #333;                         /* Color principal del texto */
+}
+
+/* Estilo para títulos principales y secundarios */
+h1, h2 {
+    text-align: center; /* Centra los encabezados */
+    color: #1a3d7c;      /* Azul oscuro elegante */
+}
+
+
+/* ======================================
+   CONTENEDOR PRINCIPAL DEL MENÚ
+   ====================================== */
+
+/* Contenedor donde se agrupan todos los botones del menú */
+.container {
+    max-width: 500px;          /* Ancho máximo */
+    margin: 0 auto;            /* Centrado horizontal */
+    display: flex;             /* Usa flexbox para ordenar elementos */
+    flex-direction: column;    /* Coloca los botones uno debajo de otro */
+    gap: 15px;                 /* Espacio entre botones */
+}
+
+
+/* ======================================
+   BOTONES PRINCIPALES DEL MENÚ
+   ====================================== */
+
+/* Estilo general de los botones */
+.btn {
+    background: #1a73e8;      /* Azul moderno */
+    padding: 12px;            /* Tamaño más cómodo */
+    border-radius: 8px;       /* Bordes redondeados */
+    text-align: center;       /* Centra el texto */
+    color: white;             /* Texto blanco */
+    text-decoration: none;    /* Elimina el subrayado del enlace */
+    font-weight: bold;        /* Texto en negritas */
+    transition: 0.25s;        /* Suaviza el cambio en hover */
+}
+
+/* Cambio de color cuando el mouse pasa encima */
+.btn:hover {
+    background: #0d47a1;      /* Azul más oscuro */
+}
+
+
+/* ================================
+   BOTÓN ESPECIAL (AJAX)
+   ================================ */
+
+/* Estilo especial para el botón de ejercicios AJAX */
+.btn-special {
+    background: #673ab7;      /* Morado */
+}
+
+/* Hover del botón especial */
+.btn-special:hover {
+    background: #4527a0;      /* Morado más oscuro */
+}
+
+
+/* ======================================
+   TARJETAS / CUADROS DE CONTENIDO
+   ====================================== */
+
+/* Contenedor con estilo de tarjeta para inputs y resultados */
+.card {
+    background: white;                           /* Fondo blanco */
+    padding: 20px;                               /* Espacio interno */
+    max-width: 500px;                            /* Ancho uniforme */
+    margin: 15px auto;                           /* Centrado + separación vertical */
+    border-radius: 12px;                         /* Bordes redondeados */
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.15);    /* Sombra suave */
+}
+
+
+/* ======================================
+   INPUTS, TEXTAREAS Y BOTONES INTERNOS
+   ====================================== */
+
+/* Estilo general compartido entre inputs, textareas y botones */
+input, textarea, button {
+    width: 100%;             /* Ocupan toda la tarjeta */
+    padding: 12px;           /* Espacio interno */
+    margin: 8px 0;           /* Espaciado estándar entre elementos */
+    border-radius: 6px;      /* Bordes redondeados */
+    border: 1px solid #bbb;  /* Borde gris claro */
+    font-size: 15px;         /* Tamaño cómodo de texto */
+}
+
+
+/* ================================
+   BOTONES DENTRO DE TARJETAS
+   ================================ */
+
+/* Estilo para los botones que ejecutan funciones */
+button {
+    background: #2196f3;   /* Azul vibrante */
+    color: white;          /* Texto blanco */
+    border: none;          /* Sin borde */
+    cursor: pointer;       /* Muestra mano al pasar */
+    font-weight: bold;     /* Resalta el texto */
+}
+
+/* Efecto hover de los botones */
+button:hover {
+    background: #0b79d0;   /* Azul más oscuro */
+}
+
+
+/* ================================
+   BOTÓN "VOLVER AL MENÚ"
+   ================================ */
+
+/* Estilo del botón/enlace para regresar */
+.btn-back {
+    display: block;           /* Se comporta como un bloque */
+    text-align: center;       /* Centra el texto */
+    margin: 20px auto;        /* Centrado con margen vertical */
+    width: 200px;             /* Ancho fijo */
+    padding: 12px;            /* Espaciado interno */
+    background: #555;         /* Gris oscuro */
+    color: white;             /* Texto blanco */
+    text-decoration: none;    /* Sin subrayado */
+    border-radius: 8px;       /* Bordes redondeados */
+}
+
+/* Hover del botón */
+.btn-back:hover {
+    background: #222;         /* Gris más oscuro */
+}

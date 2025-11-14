@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- 
+        TÍTULO DE LA PÁGINA
+        Aparece en la pestaña del navegador.
+    -->
+    <title>AJAX Demo</title>
+
+    <!-- 
+        ENLACE AL ARCHIVO CSS 
+        Aquí se carga el diseño visual de la página.
+    -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- 
+        ENLACE AL ARCHIVO JavaScript
+        Aquí está toda la lógica del AJAX.
+    -->
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<!-- 
+    TÍTULO PRINCIPAL DE LA SECCIÓN
+-->
+<h2>Ejercicios AJAX</h2>
+
+<!-- 
+    TARJETA 1: Input + Botón para ejecutar la solicitud AJAX
+-->
+<div class="card">
+
+    <!-- 
+        INPUT DONDE EL USUARIO ESCRIBE LA URL
+
+        - id="urlInput": permite que el script lo encuentre.
+        - El script coloca por defecto la URL actual del navegador.
+    -->
+    <input id="urlInput">
+
+    <!-- 
+        BOTÓN QUE EJECUTA LA FUNCIÓN mostrarContenidos()
+        Esa función es la que arma, envía y procesa la petición AJAX.
+    -->
+    <button onclick="mostrarContenidos()">Mostrar contenidos</button>
+</div>
+
+<!-- 
+    TARJETA 2: ZONA DONDE SE MUESTRA EL CONTENIDO RECIBIDO 
+    xhr.responseText se imprime aquí.
+-->
+<div class="card">
+    <h3>Contenido recibido:</h3>
+
+    <!--
+        TEXTAREA de solo lectura
+        Aquí se pega la respuesta completa del servidor.
+    -->
+    <textarea id="zonaContenido" readonly></textarea>
+</div>
+
+<!-- 
+    TARJETA 3: ESTADOS DE LA PETICIÓN AJAX 
+    Muestra en tiempo real el readyState (0–4).
+-->
+<div class="card">
+    <h3>Estados de la petición:</h3>
+
+    <!-- 
+        TEXTAREA donde se muestran estados como:
+        "0 - No iniciada", "1 - Cargando...", etc.
+    -->
+    <textarea id="zonaEstados" readonly></textarea>
+</div>
+
+<!-- 
+    TARJETA 4: TODAS LAS CABECERAS HTTP DE LA RESPUESTA
+-->
+<div class="card">
+    <h3>Cabeceras HTTP:</h3>
+
+    <!-- 
+        getAllResponseHeaders() imprime todas las cabeceras aquí.
+    -->
+    <textarea id="zonaCabeceras" readonly></textarea>
+</div>
+
+<!-- 
+    TARJETA 5: CÓDIGO DE ESTADO HTTP 
+    Ejemplo: "200 - OK" o "404 - Not Found"
+-->
+<div class="card">
+    <h3>Código de estado:</h3>
+
+    <!-- 
+        xhr.status + xhr.statusText se muestran aquí.
+    -->
+    <textarea id="zonaCodigo" readonly></textarea>
+</div>
+
+<!-- 
+    BOTÓN (enlace) PARA VOLVER AL MENÚ PRINCIPAL
+-->
+<a href="index.html" class="btn-back">Volver al menú</a>
+
+</body>
+</html>

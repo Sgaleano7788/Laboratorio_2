@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- 
+        TÍTULO DE LA PÁGINA 
+        Aparece en la pestaña del navegador.
+    -->
+    <title>Contar Vocales</title>
+
+    <!-- 
+        ARCHIVO DE ESTILOS CSS
+        Define los colores, márgenes, tamaños, estilos visuales, etc.
+    -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- 
+        ARCHIVO DE LÓGICA JAVASCRIPT 
+        Incluye la función btnContar() y el procesamiento de texto.
+    -->
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<!-- 
+    TÍTULO PRINCIPAL DEL EJERCICIO
+-->
+<h2>Contar Vocales</h2>
+
+<!-- 
+    TARJETA PRINCIPAL DEL EJERCICIO 
+    Agrupa el input, el botón y el resultado.
+-->
+<div class="card">
+
+    <!-- 
+        INPUT DONDE EL USUARIO ESCRIBE LA FRASE
+        - id="contarInput": el script lo localiza usando este id.
+        - placeholder: texto guía dentro del input.
+    -->
+    <input id="contarInput" placeholder="Escribe una frase">
+
+    <!-- 
+        BOTÓN QUE EJECUTA LA FUNCIÓN btnContar()
+        Esta función (en script.js) procesa la frase y cuenta las vocales.
+    -->
+    <button onclick="btnContar()">Contar</button>
+
+    <!-- 
+        PÁRRAFO DONDE SE MOSTRARÁ EL RESULTADO 
+        Por ejemplo: "A: 3, E: 1, I: 0, O: 2, U: 1"
+        Se actualiza desde JavaScript.
+    -->
+    <p id="contarResultado"></p>
+
+</div>
+
+<!-- 
+    BOTÓN PARA REGRESAR AL MENÚ PRINCIPAL 
+-->
+<a href="index.html" class="btn-back">Volver al menú</a>
+
+</body>
+</html>
